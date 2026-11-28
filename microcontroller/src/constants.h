@@ -13,8 +13,8 @@ constexpr int TX_PIN = 12;
 
 constexpr int RUN_CURRENT_PERCENT = 50;
 constexpr int HOLD_CURRENT_PERCENT = 25;
-constexpr int MAX_VELOCITY = 1000;
-constexpr int MAX_ACCEL = 1000;
+constexpr int MAX_VELOCITY = 100;
+constexpr int MAX_ACCEL = 100;
 constexpr int REPLY_DELAY = 4;
 constexpr int FULL_STEPS_PER_REV = 200;
 constexpr int MICROSTEPS = 128;
@@ -25,7 +25,7 @@ constexpr double TABLE_HEIGHT = 0.9144;
 constexpr double PADDLE_ATTACHMENT_RADIUS = 0.023;
 constexpr double SPOOL_RADIUS = 0.04;
 constexpr double PADDLE_RADIUS = 0.04683125;
-constexpr double CABLE_HEIGHT_DIFFERENCE = 0.005;
+constexpr double CABLE_HEIGHT_DIFFERENCE = 0.001;
 
 // Back Left Motor
 constexpr TMC2209::SerialAddress BL_SERIAL_ADDR = TMC2209::SERIAL_ADDRESS_2;

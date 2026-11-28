@@ -198,8 +198,6 @@ bool check_valid_target(double x, double y) {
 }
 
 void loop() {
-  // bl_driver.moveAtVelocity(50 * MICROSTEPS);
-  // Serial.printf("Stall guard value: %d\n", bl_driver.getStallGuardResult());
   if (!check_motors_communicating()) return;
 
   double x, y;
